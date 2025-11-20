@@ -1,2 +1,0 @@
-# python-record
-lab record
